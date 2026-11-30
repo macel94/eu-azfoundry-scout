@@ -1,6 +1,6 @@
 # EU-Compliant Azure AI Foundry Models
 
-Generated on 2026-11-23 15:49:58 UTC.
+Generated on 2026-11-30 16:45:41 UTC.
 
 | Model | Version | Deprecation Date | Regions |
 | --- | --- | --- | --- |
@@ -12,13 +12,9 @@ Generated on 2026-11-23 15:49:58 UTC.
 | text-embedding-ada-002 | 2 | 2028-02-09T00:00:00Z | francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope |
 | text-embedding-3-small | 1 | 2028-02-09T00:00:00Z | francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope |
 | text-embedding-3-large | 1 | 2028-02-09T00:00:00Z | francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope |
-| o1 | 2024-12-17 | 2026-11-19T00:00:00Z | francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope |
-| o3-mini | 2025-01-31 | 2026-11-19T00:00:00Z | francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope |
-| o3 | 2025-04-16 | 2026-11-19T00:00:00Z | francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope |
 | model-router | 2025-05-19 | 2027-01-27T00:00:00Z | francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope |
 | model-router | 2025-08-07 | 2027-01-27T00:00:00Z | francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope |
 | model-router | 2025-11-18 | 2027-05-20T00:00:00Z | francecentral, germanywestcentral, italynorth, northeurope, norwayeast, polandcentral, spaincentral, swedencentral, switzerlandnorth, westeurope |
-| o4-mini | 2025-04-16 | 2026-11-19T00:00:00Z | francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope |
 | gpt-4.1 | 2025-04-14 | 2027-04-14T00:00:00Z | francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope |
 | gpt-4.1-mini | 2025-04-14 | 2027-04-14T00:00:00Z | francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope |
 | gpt-4.1-nano | 2025-04-14 | 2027-04-14T00:00:00Z | francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope |
