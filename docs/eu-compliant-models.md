@@ -1,6 +1,6 @@
 # EU-Compliant Azure AI Foundry Models
 
-Generated on 2026-11-30 16:45:41 UTC.
+Generated on 2026-12-07 16:49:19 UTC.
 
 | Model | Version | Deprecation Date | Regions |
 | --- | --- | --- | --- |
@@ -52,3 +52,5 @@ Generated on 2026-11-30 16:45:41 UTC.
 | mistral-large-4-latest | 1 | 2027-10-27T00:00:00Z | francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope |
 | gpt-5.4-nano | 2026-03-17 | 2027-09-21T00:00:00Z | northeurope |
 | gpt-image-1.5 | 2025-12-16 | 2027-06-16T00:00:00Z | polandcentral, swedencentral |
+| MAI-Image-2.6-Flash | 2026-07-31 | 2027-05-01T00:00:00Z | swedencentral |
+| MAI-Image-2.6 | 2026-07-31 | 2027-05-01T00:00:00Z | swedencentral |
