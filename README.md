@@ -11,7 +11,7 @@ When building enterprise-grade, GDPR-compliant architectures with Bicep, ARM, or
 
 <!-- START_TABLE -->
 
-_Last updated: 2026-12-07 16:49:19 UTC._
+_Last updated: 2026-12-14 22:14:28 UTC._
 
 [Full generated output](docs/eu-compliant-models.md)
 

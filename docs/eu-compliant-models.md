@@ -1,6 +1,6 @@
 # EU-Compliant Azure AI Foundry Models
 
-Generated on 2026-12-07 16:49:19 UTC.
+Generated on 2026-12-14 22:14:28 UTC.
 
 | Model | Version | Deprecation Date | Regions |
 | --- | --- | --- | --- |
